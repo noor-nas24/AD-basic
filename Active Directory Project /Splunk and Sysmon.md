@@ -87,9 +87,27 @@ On Windows 10
 
 # Set up Forwarder
 Choose an on-premises Splunk Enterprise instance
-### deployment server[Skip]
-### Receiving indexer 
+#### deployment server[Skip]
+#### Receiving indexer 
 Host/IP address --> IP of Splunk server 192.168.1.21:9997 [Splunk IP]
 
+# Install sysmon 
+Return to https://github.com/noor-nas24/SOC-project-/blob/dd7428f7eb8d4cefd2144cb62a73d27340da90e0/Wazuh%20SIEM%20/Sysmon.md  
+go to 
+
+<img width="617" height="32" alt="image" src="https://github.com/user-attachments/assets/3dba1acf-6a33-450a-a0a0-2d593b6983b7" />
+ Create an inputs.conf file in the local folder 
+<img width="617" height="35" alt="image" src="https://github.com/user-attachments/assets/e2b22ade-53a0-4730-85ad-8ebbdeb85f30" />
+
+go to https://github.com/MyDFIR/Active-Directory-Project  for configration 
+
+restart splunkForwarder 
+
+<img width="402" height="461" alt="image" src="https://github.com/user-attachments/assets/f5915d9a-c918-42df-8d85-29f98ee53545" />
 
 
+On Splunk, go to Settings --> Indexes --> create a new index endpoint
+
+<img width="1912" height="507" alt="image" src="https://github.com/user-attachments/assets/49585a0d-1f71-4b5f-bc44-f122a53fda66" />
+
+To enable the Splunk server to receive the data, go to Settings --> Forwarding and receiving, under Receive Data --> Configure Receiving 
