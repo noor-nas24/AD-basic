@@ -61,3 +61,35 @@ sudo dpkg -i splunk.......
 <img width="785" height="60" alt="image" src="https://github.com/user-attachments/assets/542806e1-9cef-4a65-a8b3-646bdadb3ca3" />
 
 
+
+
+```
+ch /opt/splunk/
+
+```
+```
+sudo -u splunk bash 
+cd bin 
+./splunk start 
+```
+
+<img width="572" height="47" alt="image" src="https://github.com/user-attachments/assets/10c26ae0-6196-4ea0-b862-280ae228a624" />
+
+
+# Install Sysmon on the target and server 
+## Install Splunk forwarder 
+On Windows 10 
+1. Change the name to the target
+2. Change the IP to 192.168.1.23
+3. In a browser, go to 192.168.1.21:8000 [Splunk IP]
+4. And go to [https://www.splunk.com/en_us/download.html]and download Universal Forwarder
+
+
+# Set up Forwarder
+Choose an on-premises Splunk Enterprise instance
+### deployment server[Skip]
+### Receiving indexer 
+Host/IP address --> IP of Splunk server 192.168.1.21:9997 [Splunk IP]
+
+
+
