@@ -156,6 +156,9 @@ For the installation and configuration steps, refer to:
 
 Navigate to the Splunk Universal Forwarder configuration directory.
 
+<img width="831" height="26" alt="image" src="https://github.com/user-attachments/assets/6192eea9-a098-4d8a-b3ba-09a344d6a439" />
+
+
 Create an `inputs.conf` file inside the `local` folder.
 
 The configuration file will define which Windows event logs Splunk Universal Forwarder collects.
